@@ -1,1 +1,1 @@
-Welcome to the DefenseGameForSeniorProject wiki! <br />
+Welcome to the DodgeGame wiki! <br />
